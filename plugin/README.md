@@ -8,80 +8,67 @@ Plugin SDK for Ionic Portals
 npm install @ionic/portals
 ```
 
+Requires `@capacitor/core` 9 or later.
+
 ## API
 
-<docgen-index>
-
-* [`getInitialContext()`](#getinitialcontext)
-* [`publish(...)`](#publish)
-* [`subscribe(...)`](#subscribe)
-* [`unsubscribe(...)`](#unsubscribe)
-* [Interfaces](#interfaces)
-
-</docgen-index>
-
-<docgen-api>
-<!--Update the source file JSDoc comments and rerun docgen to update the docs below-->
+- [`getInitialContext()`](#getinitialcontext)
+- [`publish(...)`](#publish)
+- [`subscribe(...)`](#subscribe)
+- [Interfaces](#interfaces)
 
 ### getInitialContext()
 
 ```typescript
-getInitialContext<T = unknown>() => any
+getInitialContext<T = unknown>() => InitialContext<T> | undefined
 ```
 
-**Returns:** <code>any</code>
+Returns the initial context provided by the native application. When the web app is running in a Portal, this is always defined and includes `name`.
 
---------------------
+**Returns:** <code><a href="#initialcontext">InitialContext</a>&lt;T&gt; | undefined</code>
 
+---
 
 ### publish(...)
 
 ```typescript
-publish<TData>(message: PortalMessage<TData>) => any
+publish<TMessage extends PortalMessage>(message: TMessage) => Promise<void>
 ```
 
-| Param         | Type                                                                 |
-| ------------- | -------------------------------------------------------------------- |
-| **`message`** | <code><a href="#portalmessage">PortalMessage</a>&lt;TData&gt;</code> |
+Publishes a message to a topic that the native application can subscribe to.
 
-**Returns:** <code>any</code>
+| Param         | Type                                                     |
+| ------------- | -------------------------------------------------------- |
+| **`message`** | <code><a href="#portalmessage">PortalMessage</a></code>  |
 
---------------------
+**Returns:** <code>Promise&lt;void&gt;</code>
 
+---
 
 ### subscribe(...)
 
 ```typescript
-subscribe<T = unknown>(options: SubscribeOptions, callback: SubscriptionCallback<T>) => any
+subscribe<T = unknown>(topic: string, callback: (result: PortalMessage<T>) => void) => Promise<PluginListenerHandle>
 ```
 
-| Param          | Type                                                          |
-| -------------- | ------------------------------------------------------------- |
-| **`options`**  | <code><a href="#subscribeoptions">SubscribeOptions</a></code> |
-| **`callback`** | <code>(result: { topic: string; data: T; }) =&gt; void</code> |
+Listens for messages the native application publishes to `topic`. Call `remove()` on the returned handle to stop listening.
 
-**Returns:** <code>any</code>
+| Param          | Type                                                                                  |
+| -------------- | ------------------------------------------------------------------------------------- |
+| **`topic`**    | <code>string</code>                                                                   |
+| **`callback`** | <code>(result: <a href="#portalmessage">PortalMessage</a>&lt;T&gt;) =&gt; void</code> |
 
---------------------
-
-
-### unsubscribe(...)
+**Returns:** <code>Promise&lt;PluginListenerHandle&gt;</code>
 
 ```typescript
-unsubscribe(options: PortalSubscription) => any
+const handle = await subscribe<string>('greeting', ({ data }) => console.log(data));
+// later
+await handle.remove();
 ```
 
-| Param         | Type                                                              |
-| ------------- | ----------------------------------------------------------------- |
-| **`options`** | <code><a href="#portalsubscription">PortalSubscription</a></code> |
-
-**Returns:** <code>any</code>
-
---------------------
-
+---
 
 ### Interfaces
-
 
 #### InitialContext
 
@@ -91,27 +78,9 @@ unsubscribe(options: PortalSubscription) => any
 | **`value`**  | <code>T</code>                          |
 | **`assets`** | <code>{ [key: string]: string; }</code> |
 
-
 #### PortalMessage
 
 | Prop        | Type                |
 | ----------- | ------------------- |
 | **`topic`** | <code>string</code> |
 | **`data`**  | <code>TData</code>  |
-
-
-#### SubscribeOptions
-
-| Prop        | Type                |
-| ----------- | ------------------- |
-| **`topic`** | <code>string</code> |
-
-
-#### PortalSubscription
-
-| Prop                  | Type                |
-| --------------------- | ------------------- |
-| **`subscriptionRef`** | <code>number</code> |
-| **`topic`**           | <code>string</code> |
-
-</docgen-api>
