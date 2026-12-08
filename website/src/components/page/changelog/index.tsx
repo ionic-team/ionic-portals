@@ -1,5 +1,4 @@
 import clsx from "clsx";
-import React from "react";
 
 import styles from "./styles.module.css";
 
@@ -33,7 +32,7 @@ export default function ReleaseNotes(props: {
               styles[`release-note-${release.type}`]
             )}
           >
-            <div className={styles["release-info"]}>
+            <div>
               <div className={styles["release-header"]}>
                 <a
                   className={styles["header-link"]}

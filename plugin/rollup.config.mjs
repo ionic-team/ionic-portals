@@ -1,4 +1,3 @@
-import nodeResolve from '@rollup/plugin-node-resolve';
 const banner =
   '/*! Ionic Portals: https://ionic.io/portals - Commercial License */';
 export default {
@@ -31,5 +30,4 @@ export default {
     },
   ],
   external: ['@capacitor/core'],
-  plugins: [nodeResolve()],
 };
