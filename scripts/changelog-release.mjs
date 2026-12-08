@@ -11,7 +11,6 @@ import fetch from "node-fetch";
 import { unified } from "unified";
 import markdown from "remark-parse";
 import html from "remark-html";
-import { postUpdatesToSlack } from "./send-to-slack.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -20,31 +19,23 @@ const VERSION_FILE = resolve(__dirname, "../lerna.json");
 
 const repos = [
   {
-    productTitle: "Portals Web Plugin",
     repo: "ionic-team/ionic-portals",
     outputFile: "../website/docs/for-web/changelog.json",
-    pageUrl: "https://ionic.io/docs/portals/for-web/changelog",
     versionFileKey: "version",
   },
   {
-    productTitle: "Portals iOS",
     repo: "ionic-team/ionic-portals-ios",
     outputFile: "../website/docs/for-ios/changelog.json",
-    pageUrl: "https://ionic.io/docs/portals/for-ios/changelog",
     versionFileKey: "iosVersion",
   },
   {
-    productTitle: "Portals Android",
     repo: "ionic-team/ionic-portals-android",
     outputFile: "../website/docs/for-android/changelog.json",
-    pageUrl: "https://ionic.io/docs/portals/for-android/changelog",
     versionFileKey: "androidVersion",
   },
   {
-    productTitle: "Portals React Native",
     repo: "ionic-team/ionic-portals-react-native",
     outputFile: "../website/docs/for-react-native/changelog.json",
-    pageUrl: "https://ionic.io/docs/portals/for-react-native/changelog",
     versionFileKey: "rnVersion",
   },
 ];
@@ -56,7 +47,7 @@ const processor = unified().use(markdown).use(html);
  * @param {GithubRelease[]} releases
  * @returns {Release[]}
  */
-function formatReleases(releases, repo, productTitle, pageUrl) {
+function formatReleases(releases, repo) {
   let previousRelease = {
     repo: "",
     version: "0.0.0",
@@ -103,13 +94,8 @@ function formatReleases(releases, repo, productTitle, pageUrl) {
         };
 
         return {
-          productTitle,
-          pageUrl,
-          repo,
-          mdBody,
           body,
           name,
-          raw_published_at: release.published_at,
           published_at,
           tag_name,
           type,
@@ -213,23 +199,12 @@ async function run() {
   // Grab the current contents of the rollup version file so that we can modify it
   // during the repo iteration
   let rollupVersionContents = JSON.parse(await fs.readFile(VERSION_FILE));
-  let slackUpdateList = [];
 
   await Promise.all(
     repos.map(
-      async ({ repo, outputFile, versionFileKey, productTitle, pageUrl }) => {
-        // Keep a list of the previous release JSON for comparison
-        const previousDocReleaseArray = JSON.parse(
-          await fs.readFile(resolve(__dirname, outputFile))
-        );
-
+      async ({ repo, outputFile, versionFileKey }) => {
         const githubReleaseArray = await fetchGithubReleases(repo);
-        const docReleaseArray = formatReleases(
-          githubReleaseArray,
-          repo,
-          productTitle,
-          pageUrl
-        );
+        const docReleaseArray = formatReleases(githubReleaseArray, repo);
         await fs.writeFile(
           outputFile,
           JSON.stringify(docReleaseArray, null, 2)
@@ -237,16 +212,6 @@ async function run() {
 
         // Set new version into the rollup version contents object
         rollupVersionContents[versionFileKey] = docReleaseArray[0].version;
-
-        // Find all release updates that are new by comparing to the previous release JSON
-        slackUpdateList = [
-          ...slackUpdateList,
-          ...docReleaseArray.filter(({ version }) => {
-            return previousDocReleaseArray.find(({ prevVersion }) => {
-              return version === prevVersion;
-            });
-          }),
-        ];
       }
     )
   );
@@ -255,10 +220,6 @@ async function run() {
     VERSION_FILE,
     JSON.stringify(rollupVersionContents, null, 2)
   );
-
-  if (slackUpdateList.length > 0) {
-    await postUpdatesToSlack(slackUpdateList);
-  }
 }
 
 run();
