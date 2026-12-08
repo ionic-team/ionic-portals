@@ -22,14 +22,9 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
-  "devDependencies": {
-    "@ionic/prettier-config": "^4.0.0",
-    "prettier": "^3.1.1"
-  },
   "overrides": {
     "webpackbar": "^7.0.0"
   },
-  "prettier": "@ionic/prettier-config",
   "browserslist": {
     "production": [
       ">0.5%",
