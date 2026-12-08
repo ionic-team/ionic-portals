@@ -5,9 +5,7 @@ import styles from "./styles.module.css";
 
 interface Release {
   body: string;
-  name: string;
   published_at: string;
-  tag_name: string;
   type: string;
   version: string;
 }
@@ -17,18 +15,6 @@ export default function ReleaseNotes(props: {
   name: string;
   releases: any[];
 }) {
-  if (props.releases.length === 0) {
-    return [
-      <p>
-        Unable to load Releases. Please see all releases{" "}
-        <a href={`https://github.com/${props.repo}/releases`} target="_blank">
-          on GitHub
-        </a>
-        .
-      </p>,
-    ];
-  }
-
   return (
     <article>
       <p className={styles.intro}>

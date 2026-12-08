@@ -1,209 +1,157 @@
 [
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: add live update provider support (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/88\">#88</a>)</li>\n</ul>\n",
-    "name": "0.14.0",
     "published_at": "July 12 2026",
-    "tag_name": "0.14.0",
     "type": "minor",
     "version": "0.14.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>chore</strong>: Migrate OSSRH to Central Portal (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/82\">#82</a>)</li>\n<li><strong>chore</strong>: remove registration requirement and update license (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/86\">#86</a>)</li>\n</ul>\n",
-    "name": "0.13.1",
     "published_at": "June 22 2026",
-    "tag_name": "0.13.1",
     "type": "patch",
     "version": "0.13.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: Capacitor 8 upgrade (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/80\">#80</a>)</li>\n</ul>\n",
-    "name": "0.13.0",
     "published_at": "March 9 2026",
-    "tag_name": "0.13.0",
     "type": "minor",
     "version": "0.13.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: Capacitor 7 Upgrade (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/74\">#74</a>)</li>\n</ul>\n",
-    "name": "0.12.0",
     "published_at": "January 20 2025",
-    "tag_name": "0.12.0",
     "type": "minor",
     "version": "0.12.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: Capacitor v6.* Update (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/75\">#75</a>)</li>\n</ul>\n",
-    "name": "0.10.3",
     "published_at": "January 10 2025",
-    "tag_name": "0.10.3",
     "type": "patch",
     "version": "0.10.3"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: prevent full crash when returning from a system force-quit state (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/70\">#70</a>)</li>\n</ul>\n",
-    "name": "0.10.2",
     "published_at": "July 3 2024",
-    "tag_name": "0.10.2",
     "type": "patch",
     "version": "0.10.2"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: add overrides for onStart and onStop to pair with the bridge (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/68\">#68</a>)</li>\n<li><strong>feat</strong>: fragment viewmodel for lifecycle  (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/66\">#66</a>)</li>\n</ul>\n",
-    "name": "0.10.1",
     "published_at": "July 1 2024",
-    "tag_name": "0.10.1",
     "type": "patch",
     "version": "0.10.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: Capacitor v6 Update (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/60\">#60</a>)</li>\n</ul>\n",
-    "name": "0.10.0",
     "published_at": "April 24 2024",
-    "tag_name": "0.10.0",
     "type": "minor",
     "version": "0.10.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: support the portals CLI functionality for android serve (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/65\">#65</a>)</li>\n</ul>\n",
-    "name": "0.9.0",
     "published_at": "March 12 2024",
-    "tag_name": "0.9.0",
     "type": "minor",
     "version": "0.9.0"
   },
   {
     "body": "<p>Portals for Android 0.8.4 introduces support for differential live updates. This feature allows for updating only the changed files in a web asset bundle, reducing the amount of data that needs to be transferred to the device. This should drastically reduce the amount of data used by device to get new versions of the web assets from Appflow.</p>\n<p>The feature is enabled by default. If you would like to opt out or are interested in learning more please refer to the upgrade guide.</p>\n<p>To upgrade from the previous release please reference the <a href=\"https://ionic.io/docs/portals/for-android/upgrade-guides#portals-for-android-083--084\">UPGRADE GUIDE</a>.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: support live updates 0.5.0 and will use portal web app directory as a source for differential updates (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/62\">#62</a>)</li>\n<li><strong>fix</strong>: fix transaction exception crashing the app if the view no longer exists (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/63\">#63</a>)</li>\n<li><strong>chore</strong>: updated capacitor dependency to 5.7.+ (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/64\">#64</a>)</li>\n</ul>\n",
-    "name": "0.8.4",
     "published_at": "February 13 2024",
-    "tag_name": "0.8.4",
     "type": "patch",
     "version": "0.8.4"
   },
   {
     "body": "<p>This release updated Portals to use Capacitor 5.5.X.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat(android)</strong>: Updates to use Capacitor 5.5.X (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/55\">#55</a>)</li>\n</ul>\n",
-    "name": "0.8.3",
     "published_at": "October 13 2023",
-    "tag_name": "0.8.3",
     "type": "patch",
     "version": "0.8.3"
   },
   {
     "body": "<h3>New Feature for PortalView</h3>\n<p>PortalView can no take a Portal directly instead of relying on the PortalManager to retrieve the Portal. This is for convenience. You can read more in the docs <a href=\"https://ionic.io/docs/portals-android-api-ref/-ionic-portals/io.ionic.portals/-portal-view/index.html\">here</a></p>\n<h3>What's Changed</h3>\n<ul>\n<li>Cap version update (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/50\">#50</a>)</li>\n<li><strong>feat</strong>: added constructor for PortalView that takes a Portal directly (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/51\">#51</a>)</li>\n</ul>\n",
-    "name": "0.8.2",
     "published_at": "October 13 2023",
-    "tag_name": "0.8.2",
     "type": "patch",
     "version": "0.8.2"
   },
   {
     "body": "<h3>New Feature Remove Portal</h3>\n<p>In this release, we're introducing a new function that empowers users to efficiently remove portals when utilizing the PortalManager for managing their portal instances. This enhancement responds to user requests for the ability to dynamically remove dynamically created portals, helping to maintain a more streamlined map and prevent unnecessary growth. Notably, this feature is designed to preserve live update sessions, ensuring a seamless user experience. Usage info can be found <a href=\"https://ionic.io/docs/portals-android-api-ref/-ionic-portals/io.ionic.portals/-portal-manager/remove-portal.html\">here</a>.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: remove portal (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/48\">#48</a>)</li>\n<li><strong>chore</strong>: updated to use Capacitor 5.4.+ versions (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/49\">#49</a>)</li>\n</ul>\n",
-    "name": "0.8.1",
     "published_at": "October 13 2023",
-    "tag_name": "0.8.1",
     "type": "patch",
     "version": "0.8.1"
   },
   {
     "body": "<h3>Pub/Sub system overhaul</h3>\n<p>This update simplifies the Android pub/sub system for Ionic Portals, addressing the issue of Plugin subscriptions not being properly disposed when a Portal is dismissed. More details on usage can be found <a href=\"https://ionic.io/docs/portals/for-android/how-to/using-the-portals-plugin#communicating-via-pubsub\">here</a>. Key improvements include:</p>\n<ul>\n<li>\n<p>Utilizing Capacitor for Event Handling:\nWe now use Capacitor for event publishing, simplifying unsubscribing with provided handles, eliminating the need for arbitrary integers.</p>\n</li>\n<li>\n<p>Introducing PortalsPubSub Class:\nA new PortalsPubSub class allows scoping events to specific portals, enhancing system organization.</p>\n</li>\n</ul>\n<h3>Portals now uses Capacitor 5</h3>\n<p>This release also moves Portals to Capacitor 5.</p>\n<h3>Web Vitals moved to a Plugin</h3>\n<p>And finally we have moved WebVitals into a plugin that can be registered for each Portal. Usage can be found <a href=\"https://ionic.io/docs/portals/for-web/web-vitals#android\">here</a>.</p>\n<p><a href=\"https://ionic.io/docs/portals/for-android/upgrade-guides#portals-for-android-07x--080\">UPGRADE GUIDE</a>.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: BREAKING Overhauls to the pub/sub system (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/39\">#39</a>)</li>\n<li><strong>feat</strong>: capacitor 5 updates (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/42\">#42</a>)</li>\n<li><strong>feat!</strong>: BREAKING Make WebVitals a Plugin (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/45\">#45</a>)</li>\n</ul>\n",
-    "name": "0.8.0",
     "published_at": "October 13 2023",
-    "tag_name": "0.8.0",
     "type": "minor",
     "version": "0.8.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>chore</strong>: update dependencies for Capacitor updates and Live Updates feat (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/38\">#38</a>)</li>\n</ul>\n",
-    "name": "0.7.5",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.5",
     "type": "patch",
     "version": "0.7.5"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: support configuration files on portal-by-portal basis and within live updates (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/35\">#35</a>)</li>\n<li><strong>feat</strong>: asset sharing (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/34\">#34</a>)</li>\n</ul>\n",
-    "name": "0.7.4",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.4",
     "type": "patch",
     "version": "0.7.4"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: Web Vitals support for FCP, FID, TTFB (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/28\">#28</a>)</li>\n<li><strong>feat</strong>: added jetpack compose support for bridge availability callback (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/29\">#29</a>)</li>\n</ul>\n",
-    "name": "0.7.3",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.3",
     "type": "patch",
     "version": "0.7.3"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: callback when bridge is created (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/26\">#26</a>)</li>\n</ul>\n",
-    "name": "0.7.2",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.2",
     "type": "patch",
     "version": "0.7.2"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: remove test class (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/23\">#23</a>)</li>\n<li><strong>feat</strong>: plugin instance support (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/22\">#22</a>)</li>\n</ul>\n",
-    "name": "0.7.1",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.1",
     "type": "patch",
     "version": "0.7.1"
   },
   {
     "body": "<h2>Release Notes</h2>\n<p>This release upgrades Portals to use Capacitor 4.</p>\n<p><a href=\"https://ionic.io/docs/portals/for-android/upgrade-guides#portals-for-android-06x--070\">UPGRADE GUIDE</a></p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: Always have an initialContext (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/19\">#19</a>)</li>\n<li><strong>feat</strong>: update to cap4 and dependency updates (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/21\">#21</a>)</li>\n</ul>\n",
-    "name": "0.7.0",
     "published_at": "October 13 2023",
-    "tag_name": "0.7.0",
     "type": "minor",
     "version": "0.7.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: Allow data on SubscriptionResult to be nullable. (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/15\">#15</a>)</li>\n<li><strong>fix</strong>: update Capacitor dependency with web asset load flash fix (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/16\">#16</a>)</li>\n</ul>\n",
-    "name": "0.6.4",
     "published_at": "October 13 2023",
-    "tag_name": "0.6.4",
     "type": "patch",
     "version": "0.6.4"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>chore</strong>: update dependency versions to capacitor 3.4.0 and liveupdates 0.1.1 (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/12\">#12</a>)</li>\n</ul>\n",
-    "name": "0.6.3",
     "published_at": "October 13 2023",
-    "tag_name": "0.6.3",
     "type": "patch",
     "version": "0.6.3"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: added webview destroy call to PortalFragment (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/9\">#9</a>)</li>\n</ul>\n",
-    "name": "0.6.2",
     "published_at": "October 13 2023",
-    "tag_name": "0.6.2",
     "type": "patch",
     "version": "0.6.2"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: fixed race condition when loading fragment with initialContext (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/8\">#8</a>)</li>\n</ul>\n",
-    "name": "0.6.1",
     "published_at": "October 13 2023",
-    "tag_name": "0.6.1",
     "type": "patch",
     "version": "0.6.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: adds a default config to resolve focus issue for Portals apps (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/2\">#2</a>)</li>\n<li><strong>feat</strong>: allow an initialContext to be set on PortalFragment (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/5\">#5</a>)</li>\n</ul>\n",
-    "name": "0.6.0",
     "published_at": "October 13 2023",
-    "tag_name": "0.6.0",
     "type": "minor",
     "version": "0.6.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat(android)</strong>: basic jetpack compose support (<a href=\"https://github.com/ionic-team/ionic-portals-android/pull/1\">#1</a>)</li>\n</ul>\n",
-    "name": "0.5.1",
     "published_at": "October 13 2023",
-    "tag_name": "0.5.1",
     "type": "minor",
     "version": "0.5.1"
   }

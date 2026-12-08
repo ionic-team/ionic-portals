@@ -1,145 +1,109 @@
 [
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>chore</strong>: deprecate registration and update license (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/78\">#78</a>)</li>\n</ul>\n",
-    "name": "0.9.1",
     "published_at": "July 13 2026",
-    "tag_name": "0.9.1",
     "type": "patch",
     "version": "0.9.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: Capacitor 8 upgrade (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/75\">#75</a>)</li>\n</ul>\n<h3>Android Compatibility Note</h3>\n<ul>\n<li>Android support in this release is validated with Kotlin <code>2.1.20</code> to remain compatible with current React Native <code>0.80.x</code> Android tooling.</li>\n<li>If your app or installed plugins require Kotlin <code>2.2.x</code>, verify Android builds carefully before upgrading.</li>\n</ul>\n",
-    "name": "0.9.0",
     "published_at": "March 10 2026",
-    "tag_name": "0.9.0",
     "type": "minor",
     "version": "0.9.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(ci)</strong>: add prepack script to fix empty publish artifacts (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/73\">#73</a>)</li>\n</ul>\n",
-    "name": "0.8.5",
     "published_at": "January 14 2026",
-    "tag_name": "0.8.5",
     "type": "patch",
     "version": "0.8.5"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: add webContentsDebuggingEnabled to PortalView (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/71\">#71</a>)</li>\n</ul>\n",
-    "name": "0.8.4",
     "published_at": "January 10 2026",
-    "tag_name": "0.8.4",
     "type": "patch",
     "version": "0.8.4"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix</strong>: update null-safety and array processing, bump version to 0.8.3 (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/69\">#69</a>)</li>\n</ul>\n",
-    "name": "0.8.3",
     "published_at": "September 25 2025",
-    "tag_name": "0.8.3",
     "type": "patch",
     "version": "0.8.3"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: removing mass unsubscribe in removeListeners (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/64\">#64</a>)</li>\n</ul>\n",
-    "name": "0.8.2",
     "published_at": "August 19 2025",
-    "tag_name": "0.8.2",
     "type": "patch",
     "version": "0.8.2"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: using correct topic name for storing subscriptions (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/62\">#62</a>)</li>\n</ul>\n",
-    "name": "0.8.1",
     "published_at": "April 8 2025",
-    "tag_name": "0.8.1",
     "type": "patch",
     "version": "0.8.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: BREAKING update for Capacitor 7 (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/60\">#60</a>)</li>\n</ul>\n",
-    "name": "0.8.0",
     "published_at": "January 22 2025",
-    "tag_name": "0.8.0",
     "type": "minor",
     "version": "0.8.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: added override on receiveCommand that supports an ID of type Int (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/58\">#58</a>)</li>\n</ul>\n",
-    "name": "0.7.1",
     "published_at": "January 16 2025",
-    "tag_name": "0.7.1",
     "type": "patch",
     "version": "0.7.1"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li>Remove Deprecated APIs (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/56\">#56</a>)</li>\n</ul>\n",
-    "name": "0.7.0",
     "published_at": "June 26 2024",
-    "tag_name": "0.7.0",
     "type": "minor",
     "version": "0.7.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: Capacitor version 6 dependency update (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/51\">#51</a>)</li>\n</ul>\n",
-    "name": "0.6.0",
     "published_at": "June 25 2024",
-    "tag_name": "0.6.0",
     "type": "minor",
     "version": "0.6.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: map null values by checking JSONObject.NULL (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/53\">#53</a>)</li>\n</ul>\n",
-    "name": "0.5.2",
     "published_at": "April 29 2024",
-    "tag_name": "0.5.2",
     "type": "patch",
     "version": "0.5.2"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: Fix android events not emitting (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/49\">#49</a>)</li>\n</ul>\n",
-    "name": "0.5.1",
     "published_at": "October 2 2023",
-    "tag_name": "0.5.1",
     "type": "patch",
     "version": "0.5.1"
   },
   {
     "body": "<p>React Native Portals now uses Capacitor 5.</p>\n<p>To upgrade from the previous release please reference the <a href=\"https://ionic.io/docs/portals/for-react-native/upgrade-guides#portals-for-react-native-040--050\">UPGRADE GUIDE</a>.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: Update to IonicPortals 0.8.0 (<a href=\"https://github.com/ionic-team/ionic-portals-react-native/pull/47\">#47</a>)</li>\n</ul>\n",
-    "name": "0.5.0",
     "published_at": "September 20 2023",
-    "tag_name": "0.5.0",
     "type": "minor",
     "version": "0.5.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>fix(android)</strong>: Remove config creation in the native android code. (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/45\">#45</a>)</li>\n</ul>\n",
-    "name": "0.4.1",
     "published_at": "September 15 2023",
-    "tag_name": "0.4.1",
     "type": "patch",
     "version": "0.4.1"
   },
   {
     "body": "<h3>New Feature Asset Maps</h3>\n<p>If you are developing an application that contains multiple Portals, the Portals library supports the ability to share asset files between them. This is helpful to reduce the size of your overall app if those Portals use assets that are the same such as large media files or font files. These are called Asset Maps. You can find out more about how to use them <a href=\"https://ionic.io/docs/portals/for-react-native/how-to/sharing-assets\">here</a>.</p>\n<h3>New Feature Web Vitals</h3>\n<p>You can now observe the FCP (First Contentful Paint) on a specific Portal. A faster FCP has several key benefits for. It enhances user perception by providing quick visual feedback that a web app is loading and can reduce the perception of delay. To read about how to make use of these new feature you can read the documentation <a href=\"https://ionic.io/docs/portals/for-web/web-vitals#react-native\">here</a></p>\n<h3>New Feature Plugin Registration</h3>\n<p>There are now options for how to register plugins for a given Portal. This provides more control for React Native developers. You can read more about how to use the feature <a href=\"https://ionic.io/docs/portals/for-react-native/how-to/using-a-capacitor-plugin\">here</a></p>\n<p>To upgrade from the previous release please reference the <a href=\"https://ionic.io/docs/portals/for-react-native/upgrade-guides#portals-for-react-native-030--040\">UPGRADE GUIDE</a>.</p>\n<h3>What's Changed</h3>\n<ul>\n<li><strong>feat!</strong>: BREAKING - Plugin Registration Unification (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/40\">#40</a>)</li>\n<li><strong>feat!</strong>: Adds more information regarding a successful live update (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/39\">#39</a>)</li>\n<li><strong>feat</strong>: Asset maps (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/41\">#41</a>)</li>\n<li><strong>feat</strong>: Web vitals (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/42\">#42</a>)</li>\n</ul>\n",
-    "name": "0.4.0",
     "published_at": "April 5 2023",
-    "tag_name": "0.4.0",
     "type": "minor",
     "version": "0.4.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li>Portals 0.7.0 update (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/35\">#35</a>)</li>\n</ul>\n",
-    "name": "0.3.0",
     "published_at": "December 5 2022",
-    "tag_name": "0.3.0",
     "type": "minor",
     "version": "0.3.0"
   },
   {
     "body": "<h3>What's Changed</h3>\n<ul>\n<li><strong>feat</strong>: Secure live updates (<a href=\"https://github.com/ionic-team/react-native-ionic-portals/pull/31\">#31</a>)</li>\n<li><strong>feat</strong>: Make <code>getPortal</code> accessible via the JS interface.  (<a href=\"https://github.com/ionic-team/react-native-ionic-portal/pull/32\">#32</a>)</li>\n</ul>\n",
-    "name": "0.2.0",
     "published_at": "October 18 2022",
-    "tag_name": "0.2.0",
     "type": "minor",
     "version": "0.2.0"
   }
