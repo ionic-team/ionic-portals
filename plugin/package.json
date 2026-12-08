@@ -30,7 +30,6 @@
     "fmt": "npm run eslint -- --fix && npm run prettier -- --write",
     "eslint": "eslint . --ext ts",
     "prettier": "prettier \"**/*.{css,html,ts,js}\"",
-    "docgen": "docgen --api PortalsPlugin --output-readme README.md --output-json dist/docs.json",
     "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
     "clean": "rimraf ./dist && rimraf ./build && rimraf ./types",
     "watch": "tsc --watch",
@@ -38,7 +37,6 @@
   },
   "devDependencies": {
     "@capacitor/core": "^9.0.0",
-    "@capacitor/docgen": "^0.3.1",
     "@ionic/eslint-config": "^0.4.0",
     "@ionic/prettier-config": "^4.0.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
