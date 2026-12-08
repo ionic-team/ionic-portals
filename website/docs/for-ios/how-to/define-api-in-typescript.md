@@ -3,7 +3,6 @@ title: How To Define a Portal API
 sidebar_label: Define your own Portal APIs
 ---
 
-import { getCapacitorVersion, getPortalsVersion, getPortalsVersionIos, getPortalsVersionAndroid } from '@site/src/util';
 
 One of the biggest benefits of including Ionic Portals in an application is the ability to easily communicate between web and native code using the [PortalsPlugin](../../for-web/portals-plugin.md). 
 However, to make the integration between a Portal and your native application more seamless, creating your own Plugins may be necessary.

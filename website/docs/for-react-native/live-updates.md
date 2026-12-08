@@ -4,7 +4,7 @@ sidebar_label: Live Updates
 ---
 
 import CodeBlock from '@theme/CodeBlock';
-import { getCapacitorVersion, getPortalsVersion, getPortalsVersionIos, getPortalsVersionAndroid, getPortalsVersionRN } from '@site/src/util';
+import { getPortalsVersionRN } from '@site/src/util';
 
 Getting started with Live Updates in your Portals app.
 

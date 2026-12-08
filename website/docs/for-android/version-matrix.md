@@ -3,17 +3,6 @@ title: Android SDK Version Compatibility Guide
 sidebar_label: SDK Version Compatibility
 ---
 
-import {
-  getCapacitorVersion,
-  getPortalsVersion,
-  getPortalsVersionIos,
-  getPortalsVersionAndroid,
-  getPortalsVersionRN,
-  getiOSMinVersion,
-  getAndroidMinSdk,
-  getRnMinVersion,
-} from '@site/src/util';
-
 This guide is designed to help you align versions of the Native Android Portals SDK with the Portals Web Plugin and Capacitor. [Click here](./version-matrix.md#sdk-version-compatibility-matrix) to jump straight to the version compatibility matrix.
 
 ## Matching Dependency Versions

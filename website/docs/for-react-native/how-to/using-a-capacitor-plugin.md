@@ -6,7 +6,7 @@ sidebar_label: Use a Capacitor Plugin
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import CodeBlock from '@theme/CodeBlock';
-import { getPortalsVersion, getCapacitorVersion, getPortalsVersionIos, getPortalsVersionAndroid } from '@site/src/util';
+import { getCapacitorVersion, getPortalsVersionIos, getPortalsVersionAndroid } from '@site/src/util';
 
 <head>
   <title>How to Use Capacitor Plugins: Core & Others | Ionic</title>

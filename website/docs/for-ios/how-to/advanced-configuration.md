@@ -3,7 +3,6 @@ title: Advanced Configuration
 sidebar_label: Advanced Configuration
 ---
 
-import { getCapacitorVersion, getPortalsVersion, getPortalsVersionIos, getPortalsVersionAndroid } from '@site/src/util';
 
 Portals instances can be further configured by providing a Capacitor Configuration to the Portal.
 
