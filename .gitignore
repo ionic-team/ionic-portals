@@ -1,7 +1,2 @@
 .DS_Store
-
-# ==========
-# Plugin ignore
-# ==========
 node_modules
-plugin/dist

@@ -1,11 +1,5 @@
-# node files
 dist
-node_modules
 types
 build
 package-lock.json
-*.log
-
-# editor and OS files
 .idea
-.DS_Store
