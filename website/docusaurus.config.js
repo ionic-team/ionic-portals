@@ -6,7 +6,6 @@ const { themes } = require('prism-react-renderer')
 
 module.exports = {
   title: 'Ionic Portals',
-  tagline: 'Portals tagline',
   url: 'https://ionic.io',
   trailingSlash: false,
   baseUrl: '/docs/portals/',
@@ -15,8 +14,6 @@ module.exports = {
   onBrokenMarkdownLinks: 'throw',
   onBrokenAnchors: 'throw',
   favicon: 'img/logo.svg',
-  organizationName: 'ionic-team',
-  projectName: 'portals-docs',
   titleDelimiter: '-',
   themeConfig: {
     logo: {
@@ -69,7 +66,7 @@ module.exports = {
     prism: {
       theme: themes.github,
       darkTheme: themes.dracula,
-      additionalLanguages: ['shell-session', 'kotlin', 'groovy', 'java', 'swift', 'ruby', 'json', 'bash'],
+      additionalLanguages: ['groovy', 'java', 'ruby', 'json', 'bash'],
     },
     zoom: {
       selector: '.markdown em > img',
