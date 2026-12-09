@@ -1,33 +1,29 @@
 # Website
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+The Ionic Portals docs, built with [Docusaurus 3](https://docusaurus.io/).
 
-### Installation
+## Installation
 
-```
-$ yarn
-```
-
-### Local Development
-
-```
-$ yarn start
+```shell
+npm ci
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+## Local development
 
-### Build
-
-```
-$ yarn build
+```shell
+npm start
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+This starts a local development server and opens a browser window. Most changes are reflected live without restarting the server.
 
-### Deployment
+## Build
 
+```shell
+npm run build
 ```
-$ GIT_USER=<Your GitHub username> USE_SSH=true yarn deploy
-```
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+This generates the static site into the `build` directory.
+
+## Deployment
+
+Deployment is handled by GitHub Actions. Pull requests that change `website/` get a preview deployment, and those changes deploy to production at https://ionic.io/docs/portals when merged to `main`.
