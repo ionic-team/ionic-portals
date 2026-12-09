@@ -1,4 +1,3 @@
-import nodeResolve from '@rollup/plugin-node-resolve';
 const banner =
   '/*! Ionic Portals: https://ionic.io/portals - Commercial License */';
 export default {
@@ -13,23 +12,19 @@ export default {
         '@capacitor/core': 'ionicExports',
       },
       sourcemap: true,
-      inlineDynamicImports: true,
     },
     {
       file: 'dist/index.js',
       format: 'esm',
       banner,
       sourcemap: true,
-      inlineDynamicImports: true,
     },
     {
       file: 'dist/index.cjs.js',
       format: 'cjs',
       banner,
       sourcemap: true,
-      inlineDynamicImports: true,
     },
   ],
   external: ['@capacitor/core'],
-  plugins: [nodeResolve()],
 };

@@ -4,7 +4,7 @@ sidebar_label: Getting Started Guide
 ---
 
 import CodeBlock from '@theme/CodeBlock';
-import { getCapacitorVersion, getPortalsVersion, getPortalsVersionIos, getPortalsVersionAndroid, getPortalsVersionRN, getiOSMinVersion, getAndroidMinSdk, getRnMinVersion } from '@site/src/util';
+import { getPortalsVersion, getPortalsVersionAndroid } from '@site/src/util';
 
 ## License
 

@@ -1,4 +1,3 @@
-//@ts-ignore
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 export const getCapacitorVersion = () => {

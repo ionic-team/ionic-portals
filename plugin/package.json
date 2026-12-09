@@ -26,33 +26,17 @@
     "native"
   ],
   "scripts": {
-    "lint": "npm run eslint && npm run prettier -- --check",
-    "fmt": "npm run eslint -- --fix && npm run prettier -- --write",
-    "eslint": "eslint . --ext ts",
-    "prettier": "prettier \"**/*.{css,html,ts,js}\"",
-    "docgen": "docgen --api PortalsPlugin --output-readme README.md --output-json dist/docs.json",
     "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
     "clean": "rimraf ./dist && rimraf ./build && rimraf ./types",
-    "watch": "tsc --watch",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@capacitor/core": "^9.0.0",
-    "@capacitor/docgen": "^0.3.1",
-    "@ionic/eslint-config": "^0.4.0",
-    "@ionic/prettier-config": "^4.0.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "eslint": "^8.57.1",
-    "prettier": "^3.6.2",
     "rimraf": "^6.1.0",
     "rollup": "^4.53.2",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "@capacitor/core": ">=9.0.0"
-  },
-  "prettier": "@ionic/prettier-config",
-  "eslintConfig": {
-    "extends": "@ionic/eslint-config/recommended"
   }
 }

@@ -24,4 +24,4 @@ jobs:
 
       - name: Publish package
         working-directory: plugin
-        run: npm publish --no-git-checks
+        run: npm publish

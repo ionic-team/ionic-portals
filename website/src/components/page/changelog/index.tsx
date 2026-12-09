@@ -1,13 +1,10 @@
 import clsx from "clsx";
-import React from "react";
 
 import styles from "./styles.module.css";
 
 interface Release {
   body: string;
-  name: string;
   published_at: string;
-  tag_name: string;
   type: string;
   version: string;
 }
@@ -17,26 +14,6 @@ export default function ReleaseNotes(props: {
   name: string;
   releases: any[];
 }) {
-  if (props.releases.length === 0) {
-    console.warn(`Could not load release notes data. Make sure that you have a valid GITHUB_TOKEN.
-
-Create a personal access token by following the below guide:
-https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-
-and then authorize it to work with SSO:
-https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-saml-single-sign-on/authorizing-a-personal-access-token-for-use-with-saml-single-sign-on`);
-
-    return [
-      <p>
-        Unable to load Releases. Please see all releases{" "}
-        <a href={`https://github.com/${props.repo}/releases`} target="_blank">
-          on GitHub
-        </a>
-        .
-      </p>,
-    ];
-  }
-
   return (
     <article>
       <p className={styles.intro}>
@@ -55,7 +32,7 @@ https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating
               styles[`release-note-${release.type}`]
             )}
           >
-            <div className={styles["release-info"]}>
+            <div>
               <div className={styles["release-header"]}>
                 <a
                   className={styles["header-link"]}

@@ -4,7 +4,7 @@ sidebar_label: Appflow Live Updates
 ---
 
 import CodeBlock from '@theme/CodeBlock';
-import { getCapacitorVersion, getPortalsVersion, getPortalsVersionIos, getPortalsVersionAndroid, getPortalsVersionRN, getLiveUpdatesAndroidVersion } from '@site/src/util';
+import { getPortalsVersionAndroid, getLiveUpdatesAndroidVersion } from '@site/src/util';
 
 Getting started with Live Updates in your Portals app.
 

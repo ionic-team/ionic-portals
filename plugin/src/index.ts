@@ -53,7 +53,6 @@ export function getInitialContext<T = unknown>():
   | InitialContext<T>
   | undefined {
   if (Capacitor.getPlatform() === 'android') {
-    // eslint-disable-next-line
     //@ts-ignore
     return JSON.parse(AndroidInitialContext.initialContext());
   } else {

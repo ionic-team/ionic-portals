@@ -4,7 +4,7 @@ sidebar_label: Use a Capacitor Plugin
 ---
 
 import CodeBlock from '@theme/CodeBlock';
-import { getPortalsVersion, getCapacitorVersion, getPortalsVersionIos, getPortalsVersionAndroid } from '@site/src/util';
+import { getCapacitorVersion, getPortalsVersionIos } from '@site/src/util';
 
 <head>
   <title>How to Use Capacitor Plugins: Core & Others | Ionic</title>
