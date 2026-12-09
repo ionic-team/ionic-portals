@@ -28,7 +28,6 @@
   "scripts": {
     "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
     "clean": "rimraf ./dist && rimraf ./build && rimraf ./types",
-    "watch": "tsc --watch",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
